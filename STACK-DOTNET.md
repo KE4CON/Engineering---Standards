@@ -95,8 +95,11 @@ Windows-only test correctly skips on macOS).
 - Give the desktop host a developer-only switch, for example `--screenshot <name> <out.png>`, that builds
   the named window with fixture or demo data (never the user's settings: point the settings folder at a
   temporary one), waits for layout and rendering (`Dispatcher.UIThread` idle, then a short poll for
-  tiles or async content — no fixed sleep as the only wait), renders it with `RenderTargetBitmap` at a
-  scale of 2, saves the PNG and exits. Keep the switch out of the user-facing help.
+  tiles or async content — no fixed sleep as the only wait), renders it with `RenderTargetBitmap`, saves
+  the PNG and exits. Keep the switch out of the user-facing help.
+- Scale: new projects render at 2 (sharp on high-resolution screens and in print). A project whose guides
+  already crop or blank parts of pictures by pixel position keeps the scale and window size those
+  positions were measured at, set once in its shot list — changing it would move every crop.
 - On Linux and in CI, run it under a virtual display: `xvfb-run -a dotnet <Desktop.dll> --screenshot …`.
   Fonts differ between machines, so pictures are committed as made on one machine and never compared byte
   for byte in CI.
