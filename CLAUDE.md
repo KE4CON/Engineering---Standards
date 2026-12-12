@@ -9,8 +9,11 @@ tested, recorded and documented. It contains no project code.
   - a version bump in `VERSION` and in the "Version" line of README.md and each document's subtitle
     (patch = wording; minor = new rule or method; major = a rule changed or removed);
   - a CHANGELOG.md entry: version, date, what changed, **why**, and the PR number.
-- **General rules only.** Nothing specific to one project. A rule may cite the project and date it was
-  learned on (that is its evidence), but must be written so it applies anywhere.
+- **General rules only — no project's details inside a rule.** A rule, its reason and its examples are
+  written so they apply to any project: no project names, device models, product-specific commands, file
+  names or package names that only one project uses. Keep the *reason* (the incident, described in general
+  terms, with its date). WHICH project a lesson came from is recorded only in CHANGELOG.md. The project
+  register (ADOPTION.md) and the history in README.md naturally name projects; that is fine.
 - **Every rule says what, why and how.** A rule without its reason gets re-debated; keep the reason.
 - **Never weaken a rule silently.** Removing or relaxing one is a major version with the reason recorded.
 - **Plain language.** Follow DOCUMENTATION.md's voice: short sentences, define acronyms on first use,
