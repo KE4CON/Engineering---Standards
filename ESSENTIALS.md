@@ -1,6 +1,6 @@
 # KE4CON Engineering Standard — Essentials
 
-*Version 1.2.0. The rules that apply in every session of every project. This file is what projects
+*Version 1.2.1. The rules that apply in every session of every project. This file is what projects
 import into CLAUDE.md; the full documents (same folder) give the reasons and details — read them when
 the task calls for it.*
 
@@ -67,6 +67,8 @@ the task calls for it.*
 - Tools must work on Windows and Mac: no hard-coded OS paths (detect OS → usual locations → `PATH` →
   env override); per-computer Python venv with its setup line written down; say if tested on one only.
 - Each computer: run `scripts/setup-computer.*` once; its start-up hook keeps the standard current.
+- Offer to adopt the standard only in a real project (a git repository with code or documents) — never in an
+  empty, scratch or test folder, a home folder or downloads; never adopt without asking.
 - Hardware sessions: copy the device data first; record device/firmware/OS; capture replies verbatim.
 
 ## Documentation (full text: `DOCUMENTATION.md`)

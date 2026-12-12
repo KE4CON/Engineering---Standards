@@ -1,6 +1,6 @@
 # Adopting the Standard
 
-*KE4CON Engineering Standard v1.2.0 — how a project comes under the standard, and where every project stands.*
+*KE4CON Engineering Standard v1.2.1 — how a project comes under the standard, and where every project stands.*
 
 > **In a nutshell.** Each project adopts the standard in one pull request: copy the standard in, add the
 > CLAUDE.md section, start the changelog and findings ledger, add the CI checks, and write a short
@@ -18,6 +18,10 @@
 | **None** | Forks of other people's projects, archived repositories, practice repositories | Nothing. Listed here so the choice is on record. |
 
 ## The adoption pull request (one per project)
+
+**Only real projects.** Adopt the standard in a git repository that holds a project's code or documents —
+never in an empty, scratch or test folder, a home folder or a downloads folder, even if a session there
+offers to (one did, in an empty test folder, 2026-12-12).
 
 1. **Adoption audit first.** Compare the project with each document here and write the gaps into
    `docs/internal/audit/FINDINGS.md` as an entry headed "Adoption audit — KE4CON Engineering Standard

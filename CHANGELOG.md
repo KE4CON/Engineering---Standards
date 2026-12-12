@@ -5,6 +5,20 @@ why, and the pull request.
 
 ---
 
+## 1.2.1 — 2026-12-12
+
+### Setup confirmed on both of the owner's computers; adoption offers only in real projects (patch)
+
+- **Setup scripts confirmed on real machines** (WORKFLOW.md): the MacBook Pro (bash; the Claude desktop
+  app then answered "1.2.0") and the Windows 11 laptop (Windows PowerShell 5.1 — the one version not
+  tested before release; `settings.json` stayed valid with every earlier setting kept; Claude Code 2.1.332
+  answered "v1.2.0" with no hook error).
+- **Adopt only in a real project** (ESSENTIALS, ADOPTION.md, user template): the Mac check was run in a
+  new empty folder, the session offered to adopt the standard there, and it turned the empty folder into
+  a pretend project (deleted afterwards). The rule now says when not to offer; it is in ESSENTIALS so
+  both computers receive it through their start-up hook — the user-level CLAUDE.md files on existing
+  computers are not changed by the hook. The setup check is now run from the home folder.
+
 ## 1.2.0 — 2026-12-12
 
 ### The owner's Mac rules, the house visual style settled, and one setup script per computer (minor)
