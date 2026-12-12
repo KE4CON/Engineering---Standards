@@ -5,6 +5,31 @@ why, and the pull request.
 
 ---
 
+## 1.2.0 — 2026-12-12
+
+### The owner's Mac rules, the house visual style settled, and one setup script per computer (minor)
+
+- **Build tools for every computer** (WORKFLOW.md §7, ESSENTIALS): no hard-coded Windows-only or Mac-only
+  paths (detect the system → usual locations → `PATH` → environment override); a Python virtual
+  environment per computer with its setup line written down; a tool tested on one computer is reported as
+  that. From the user-level Claude file on Jim's Mac (written 2026-08-18).
+- **House visual style decided: "Look B"** (DOCUMENTATION.md, new decision record and value table).
+  The Mac also held a `document-standard` skill describing a navy-and-gold style measured in August from
+  an APRS-Command manual. Measured again 2026-12-12 (raw Word XML, and independently with python-docx):
+  APRS-Command has **two** looks — the skill had measured the *older* hand-made manual, now in its
+  `docs/archive/` (Look A: Calibri, `#0F2A4A`), while its current published manuals, built by
+  `docs/manual-build/style.py`, use Look B (Segoe UI, `#1F3A5F`, gold `#D9A521`). SDS Studio's
+  `style.py` has exactly Look B's values. Jim chose Look B. Look A is retired; the skill is taken out of
+  use by the setup script (moved, not deleted). Learned the hard way twice now: a style must be copied
+  from its source file, not from a description or an older copy.
+- **Every computer stays current automatically.** New `scripts/setup-computer.ps1` (Windows) and
+  `scripts/setup-computer.sh` (macOS/Linux): download or update the standard, write the user-level
+  CLAUDE.md if none imports the standard (old one backed up), add a Claude Code start-up hook that pulls
+  the standard at the start of every session (settings backed up), and retire a Look A skill. Tested on
+  temporary home folders here (bash; PowerShell 7.6): first run, second run (no changes), existing
+  settings and hooks kept. Not yet run on Windows PowerShell 5.1 or on a real Mac.
+- Template, README and ESSENTIALS updated; README's "still to fold in" note about the Mac is resolved.
+
 ## 1.1.2 — 2026-12-12
 
 ### Repository housekeeping (patch — no rule changed)

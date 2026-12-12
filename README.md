@@ -1,6 +1,6 @@
 # KE4CON Engineering Standard
 
-**Version 1.1.2** · Owner: Jim Rospopo, KE4CON · Applies to every KE4CON project — past, present and future.
+**Version 1.2.0** · Owner: Jim Rospopo, KE4CON · Applies to every KE4CON project — past, present and future.
 
 One set of engineering and design principles, one quality assurance (QA) process, one audit trail and one
 development workflow, kept in one place so every project works the same way. Each project adopts this
@@ -42,7 +42,10 @@ standard and adds only what is unique to it.
    `CLAUDE.md` then holds only what is unique to that project.
 2. **On your own computers.** `templates/user-CLAUDE.md` goes in Claude Code's user-level file
    (`~/.claude/CLAUDE.md` on macOS/Linux, `%USERPROFILE%\.claude\CLAUDE.md` on Windows), so even a brand-new
-   project starts under the standard from its first session.
+   project starts under the standard from its first session. One setup script per computer
+   (`scripts/setup-computer.ps1` for Windows, `scripts/setup-computer.sh` for macOS/Linux) puts it there,
+   and adds a start-up hook so every Claude Code session first fetches the newest standard — whichever
+   computer you sit down at (WORKFLOW.md, "Keeping every computer on the current standard").
 3. **Staying current.** A small CI job in each project (`templates/standard-check.yml`) compares the
    project's copy with the latest version here and posts a warning — never a failure — when it falls behind.
 
@@ -72,8 +75,7 @@ Version 1.1 folds in the owner's own standing rules from his user-level Claude f
 verification and PDF table grounding, single source of truth, project status currency, documentation
 highlighting and chapter grouping, and code signing.
 
-**Still to fold in:** the owner's second computer (a Mac) has its own user-level Claude file and a
-`document-standard` skill that may hold rules not yet here. They will be compared and merged in a later
-version.
+Version 1.2 folds in the rules from the owner's Mac (cross-platform tools), settles the house visual
+style ("Look B", measured from the current APRS-Command manuals) and adds the per-computer setup script.
 
 Copyright © 2026 James Rospopo, KE4CON.
