@@ -1,6 +1,6 @@
 # KE4CON Engineering Standard
 
-**Version 1.2.2** · Owner: Jim Rospopo, KE4CON · Applies to every KE4CON project — past, present and future.
+**Version 1.3.0** · Owner: Jim Rospopo, KE4CON · Applies to every KE4CON project — past, present and future.
 
 One set of engineering and design principles, one quality assurance (QA) process, one audit trail and one
 development workflow, kept in one place so every project works the same way. Each project adopts this
@@ -29,7 +29,7 @@ standard and adds only what is unique to it.
 | [STACK-DOTNET.md](STACK-DOTNET.md) | **C# / .NET / Avalonia rules** — the stack-specific lessons (applies to .NET projects only). |
 | [ADOPTION.md](ADOPTION.md) | **How a project adopts the standard**, and the register of every KE4CON project and its status. |
 | [guides/](guides/) | **Printable step-by-step guides** (PDF, built from the `.md` beside it with `scripts/build_guides.py`). |
-| [templates/](templates/) | Drop-in files: the CLAUDE.md section, changelog, findings ledger, CI check, `.gitattributes`, the `docs/build_all.py` rebuild-and-drift-guard script, and the user-level Claude file for your own computers. |
+| [templates/](templates/) | Drop-in files: the CLAUDE.md section, changelog, findings ledger, CI check, `.gitattributes`, the `docs/build_all.py` rebuild-and-drift-guard script, the web manuals reader (`build_reader.py` + `pages.yml`), and the user-level Claude file for your own computers. |
 | [CHANGELOG.md](CHANGELOG.md) | Every change to this standard, newest first. |
 
 ## How it reaches every project
