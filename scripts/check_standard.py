@@ -97,7 +97,8 @@ def check_links():
 
 def check_neutral():
     rx = re.compile("|".join(FORBIDDEN))
-    files = RULE_DOCS + [f"templates/{n}" for n in sorted(os.listdir(os.path.join(ROOT, "templates")))]
+    files = RULE_DOCS + [f"templates/{n}" for n in sorted(os.listdir(os.path.join(ROOT, "templates")))
+                         if os.path.isfile(os.path.join(ROOT, "templates", n))]
     for rel in files:
         for i, line in enumerate(read(rel).splitlines(), 1):
             m = rx.search(line)
