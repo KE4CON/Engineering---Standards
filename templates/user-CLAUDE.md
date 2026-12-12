@@ -24,3 +24,14 @@ when the task calls for it.
   (`~/.claude/ke4con-standard/ADOPTION.md`) — do not adopt it without asking.
 - For C# / .NET / Avalonia projects also follow `~/.claude/ke4con-standard/STACK-DOTNET.md`.
 - The project's own CLAUDE.md adds project-specific rules; where it is stricter, it wins.
+
+## Private — this computer only (never commit this section anywhere)
+
+<!--
+  Details that must not be in any repository or in the public standard: code-signing account names,
+  endpoints, certificate profiles, the folder of the shared signing scripts, local paths to tools.
+  DISTRIBUTION.md in the standard names only the KINDS of settings; the values go here.
+-->
+- Code signing (Windows): endpoint …, account …, certificate profile …, shared signer folder ….
+- Code signing (macOS): team/identity notes ….
+- Other machine-specific notes: ….
