@@ -5,6 +5,18 @@ why, and the pull request.
 
 ---
 
+## 1.3.1 — 2026-12-12
+
+### A visible Help menu in every program, with a test so it is never forgotten (patch — rule clarified)
+
+- **DOCUMENTATION.md ("Manuals on the web"), ESSENTIALS, QA.md:** 1.3.0 asked for "Help → User Manual
+  (online)" without saying where or what else. Now every program with a window has a visible **Help** menu
+  (or a **Help ▾** button when there is no menu bar) with three entries in a fixed order — User Manual
+  (online), What's new, About — the addresses as named constants, a private project pointing at its local
+  manual instead, and a **Help menu test** in every program that fails the build if any of it goes missing
+  (QA.md). The release checklist opens Help → User Manual and What's new. First done in SDS Studio
+  (2026-12-12, its PR #9), at the owner's request that it be automatic "so that we don't forget it".
+
 ## 1.3.0 — 2026-12-12
 
 ### Manuals on the web; one PR at a time; settings folders per OS (minor — new rules and templates)
