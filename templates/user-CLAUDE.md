@@ -2,9 +2,9 @@
   Claude Code's user-level instructions — applies to EVERY project on this computer.
   Put this file at:  Windows  %USERPROFILE%\.claude\CLAUDE.md   (e.g. C:\Users\jrosp\.claude\CLAUDE.md)
                      macOS / Linux  ~/.claude/CLAUDE.md
-  And clone the standard once next to it:
-                     git clone https://github.com/KE4CON/Engineering-Standards.git ~/.claude/ke4con-standard
-  Update it now and then with:  git -C ~/.claude/ke4con-standard pull
+  Easiest: run the setup script once per computer (WORKFLOW.md, "Keeping every computer on the current
+  standard") - it downloads the standard, writes this file and adds a start-up hook that keeps the
+  standard current at the start of every Claude Code session.
   Windows: "~" works in the import line (confirmed 2026-12-12, Windows 11, Claude Code 2.1.332).
   Check after setup, from an empty folder:
       claude -p "Which KE4CON Engineering Standard version are you following, and what is rule P1?"
@@ -24,6 +24,8 @@ when the task calls for it.
 - If it does not, follow the copy above, and offer to adopt the standard in the project
   (`~/.claude/ke4con-standard/ADOPTION.md`) — do not adopt it without asking.
 - For C# / .NET / Avalonia projects also follow `~/.claude/ke4con-standard/STACK-DOTNET.md`.
+- For releases and code signing follow ~/.claude/ke4con-standard/DISTRIBUTION.md.
+- For documents, use the house style (Look B) in ~/.claude/ke4con-standard/DOCUMENTATION.md.
 - The project's own CLAUDE.md adds project-specific rules; where it is stricter, it wins.
 
 ## Private — this computer only (never commit this section anywhere)
