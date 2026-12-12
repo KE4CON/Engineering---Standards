@@ -17,6 +17,8 @@ import os
 import re
 import sys
 
+sys.dont_write_bytecode = True   # importing sync_standard.py must not leave a __pycache__ folder behind
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 RULE_DOCS = ["ESSENTIALS.md", "PRINCIPLES.md", "QA.md", "AUDIT-TRAIL.md", "WORKFLOW.md",
              "DOCUMENTATION.md", "DISTRIBUTION.md", "STACK-DOTNET.md"]

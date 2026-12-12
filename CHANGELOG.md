@@ -5,6 +5,17 @@ why, and the pull request.
 
 ---
 
+## 1.1.2 — 2026-12-12
+
+### Repository housekeeping (patch — no rule changed)
+
+A Python cache file (`scripts/__pycache__/…pyc`), created when the 1.1.1 self-check imported the sync
+script, was committed by mistake. Removed; `.gitignore` now excludes `__pycache__/` and `*.pyc`, and
+`check_standard.py` no longer writes the cache at all.
+
+`templates/user-CLAUDE.md`: the `~` import path is now confirmed to work on Windows (Windows 11,
+Claude Code 2.1.332, 2026-12-12), and the setup check is a one-line `claude -p` command.
+
 ## 1.1.1 — 2026-12-12
 
 ### Sync script now copies DISTRIBUTION.md (patch: fix — no rule changed)
