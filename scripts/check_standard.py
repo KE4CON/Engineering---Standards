@@ -8,7 +8,8 @@ Self-check for the KE4CON Engineering Standard repository (run in CI and before 
    the printable guides).
 2. Every principle in PRINCIPLES.md (P1, P2, …) has its one-line summary in ESSENTIALS.md.
 3. Every relative Markdown link resolves to a file (and an #anchor to a heading, when given).
-4. Rule documents name no project or device (CLAUDE.md, "General rules only"). Naming a project as the
+4. sync_standard.py copies every document of the standard to projects.
+5. Rule documents name no project or device (CLAUDE.md, "General rules only"). Naming a project as the
    model or benchmark to copy is allowed only for the projects in BENCHMARKS.
 Exits 1 and lists every problem when anything fails.
 """
@@ -103,7 +104,20 @@ def check_neutral():
                                 f"(provenance goes in CHANGELOG.md)")
 
 
+def check_sync_list():
+    """Every document of the standard must reach projects: sync_standard.py's lists must name it."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("sync", os.path.join(ROOT, "scripts", "sync_standard.py"))
+    sync = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(sync)
+    shipped = set(sync.DOCS) | set(sync.DOTNET)
+    for name in sorted(os.listdir(ROOT)):
+        if name.endswith(".md") and name not in ("README.md", "CLAUDE.md") and name not in shipped:
+            problems.append(f"scripts/sync_standard.py does not copy {name} to projects")
+
+
 def main():
+    check_sync_list()
     check_versions()
     check_principles()
     check_links()

@@ -5,6 +5,15 @@ why, and the pull request.
 
 ---
 
+## 1.1.1 — 2026-12-12
+
+### Sync script now copies DISTRIBUTION.md (patch: fix — no rule changed)
+
+1.1.0 added DISTRIBUTION.md, but `scripts/sync_standard.py` has a fixed list of files and was not
+updated, so projects syncing 1.1.0 did not get it (found on the first sync, SDS Studio, 2026-12-12).
+Fixed, and `scripts/check_standard.py` now fails when any document of the standard is missing from the
+sync script's list, so a new document can never be left behind again.
+
 ## 1.1.0 — 2026-12-12
 
 ### The owner's own standing rules folded in (minor: new rules and methods)

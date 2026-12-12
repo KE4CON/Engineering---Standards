@@ -15,8 +15,8 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, ".."))
-DOCS = ["ESSENTIALS.md", "PRINCIPLES.md", "QA.md", "AUDIT-TRAIL.md", "WORKFLOW.md", "DOCUMENTATION.md", "ADOPTION.md",
-        "CHANGELOG.md", "VERSION"]
+DOCS = ["ESSENTIALS.md", "PRINCIPLES.md", "QA.md", "AUDIT-TRAIL.md", "WORKFLOW.md", "DOCUMENTATION.md",
+        "DISTRIBUTION.md", "ADOPTION.md", "CHANGELOG.md", "VERSION"]
 DOTNET = ["STACK-DOTNET.md"]
 
 
