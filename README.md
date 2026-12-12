@@ -1,13 +1,13 @@
 # KE4CON Engineering Standard
 
-**Version 1.0.1** · Owner: Jim Rospopo, KE4CON · Applies to every KE4CON project — past, present and future.
+**Version 1.1.0** · Owner: Jim Rospopo, KE4CON · Applies to every KE4CON project — past, present and future.
 
 One set of engineering and design principles, one quality assurance (QA) process, one audit trail and one
 development workflow, kept in one place so every project works the same way. Each project adopts this
 standard and adds only what is unique to it.
 
-> **In a nutshell.** Build foundations first, one piece per pull request. Never guess — ground every value
-> in the real specification, and write down what is not yet confirmed. Protect the user's data above all.
+> **In a nutshell.** Order the work so nothing finished has to be redone. Never guess — ground every value
+> in the real source, verify it a second way, and write down what is not yet confirmed. Protect the user's data above all.
 > Every bug gets a test before you move on. Keep a written record of what changed, what was found, and
 > what was decided — and why.
 
@@ -25,10 +25,11 @@ standard and adds only what is unique to it.
 | [AUDIT-TRAIL.md](AUDIT-TRAIL.md) | **Audit trail** — the changelog, findings ledger, verified/unverified lists and decision records every project keeps. |
 | [WORKFLOW.md](WORKFLOW.md) | **Development workflow** — session start, branches and pull requests, CI, releases, the docs pipeline. |
 | [DOCUMENTATION.md](DOCUMENTATION.md) | **Documentation and installer standards** — audience, voice, the three core guides, the house pipeline. |
+| [DISTRIBUTION.md](DISTRIBUTION.md) | **Code signing and distribution** — how every app is built, signed and shipped (no secrets — names and patterns only). |
 | [STACK-DOTNET.md](STACK-DOTNET.md) | **C# / .NET / Avalonia rules** — the stack-specific lessons (applies to .NET projects only). |
 | [ADOPTION.md](ADOPTION.md) | **How a project adopts the standard**, and the register of every KE4CON project and its status. |
 | [guides/](guides/) | **Printable step-by-step guides** (PDF, built from the `.md` beside it with `scripts/build_guides.py`). |
-| [templates/](templates/) | Drop-in files: the CLAUDE.md section, changelog, findings ledger, CI check, `.gitattributes`, and the user-level Claude file for your own computers. |
+| [templates/](templates/) | Drop-in files: the CLAUDE.md section, changelog, findings ledger, CI check, `.gitattributes`, the `docs/build_all.py` rebuild-and-drift-guard script, and the user-level Claude file for your own computers. |
 | [CHANGELOG.md](CHANGELOG.md) | Every change to this standard, newest first. |
 
 ## How it reaches every project
@@ -64,6 +65,15 @@ the standard", and then promotes it here so every project gets it — see
 Version 1.0 is distilled from two projects: **IcomRigControl** (where most of these rules were learned,
 often the hard way, August–December 2026) and **SDS Studio** (which adopted them and added the
 hardware-verification discipline). Rules cite the project and date they came from, so the reason
-behind each one is never lost.
+behind each one is never lost (in [CHANGELOG.md](CHANGELOG.md), not inside the rules).
+
+Version 1.1 folds in the owner's own standing rules from his user-level Claude file (August–December
+2026): the real "Rule #1" on order of work (learned on a multi-board hardware project), two-tool
+verification and PDF table grounding, single source of truth, project status currency, documentation
+highlighting and chapter grouping, and code signing.
+
+**Still to fold in:** the owner's second computer (a Mac) has its own user-level Claude file and a
+`document-standard` skill that may hold rules not yet here. They will be compared and merged in a later
+version.
 
 Copyright © 2026 James Rospopo, KE4CON.

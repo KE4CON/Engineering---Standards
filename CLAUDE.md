@@ -13,7 +13,10 @@ tested, recorded and documented. It contains no project code.
   written so they apply to any project: no project names, device models, product-specific commands, file
   names or package names that only one project uses. Keep the *reason* (the incident, described in general
   terms, with its date). WHICH project a lesson came from is recorded only in CHANGELOG.md. The project
-  register (ADOPTION.md) and the history in README.md naturally name projects; that is fine.
+  register (ADOPTION.md) and the history in README.md naturally name projects; that is fine. So does
+  naming a project as the **model or benchmark to copy** (DOCUMENTATION.md's "the APRS-Command User Manual
+  is the benchmark", DISTRIBUTION.md's model workflow) — that points to an example, it does not carry the
+  project's details into the rule. `scripts/check_standard.py` enforces this with an allow-list.
 - **Every rule says what, why and how.** A rule without its reason gets re-debated; keep the reason.
 - **Never weaken a rule silently.** Removing or relaxing one is a major version with the reason recorded.
 - **Plain language.** Follow DOCUMENTATION.md's voice: short sentences, define acronyms on first use,
@@ -25,11 +28,15 @@ tested, recorded and documented. It contains no project code.
 ## Layout
 - `README.md` — overview, versioning, how the standard reaches projects.
 - `ESSENTIALS.md` — the one-page summary projects import. **Keep it in step** with every rule change.
-- `PRINCIPLES.md`, `QA.md`, `AUDIT-TRAIL.md`, `WORKFLOW.md`, `DOCUMENTATION.md`, `STACK-DOTNET.md`,
-  `ADOPTION.md` — the standard.
+- `PRINCIPLES.md`, `QA.md`, `AUDIT-TRAIL.md`, `WORKFLOW.md`, `DOCUMENTATION.md`, `DISTRIBUTION.md`,
+  `STACK-DOTNET.md`, `ADOPTION.md` — the standard.
 - `VERSION` — the current version, one line (read by projects' CI check).
 - `templates/` — drop-in files for adopting projects and for the user-level Claude file.
 - `scripts/sync_standard.py` — copies the standard into a project's `standards/` folder.
+- `scripts/check_standard.py` — the self-check (versions, ESSENTIALS covers every principle, links,
+  neutrality). CI runs it (`.github/workflows/check.yml`); run it before every PR.
+- **Never put signing account names, endpoints, profiles or local paths here** — this repository is
+  public. Those go in the private section of each computer's user-level Claude file.
 - `guides/*.md` → `guides/*.pdf` — printable how-to guides for Jim. The `.md` is the source; rebuild the
   PDF with `python scripts/build_guides.py` in the same PR as any change, and commit both. Keep each guide
   in step with the documents it describes (e.g. ADOPTION.md "How the standard grows").
