@@ -23,7 +23,7 @@
    `docs/internal/audit/FINDINGS.md` as an entry headed "Adoption audit — KE4CON Engineering Standard
    v1.x", one ☐ line per gap. Do not fix everything in this PR; fix what is quick and safe, record the rest.
 2. **Copy the standard in.** From the project root:
-   `python <path-to>/Engineering---Standards/scripts/sync_standard.py .`
+   `python <path-to>/Engineering-Standards/scripts/sync_standard.py .`
    This writes `standards/` (the documents, stamped with the version). Never edit files in `standards/`.
 3. **CLAUDE.md.** Add the section from `templates/CLAUDE-section.md` near the top. Then remove from the
    project's CLAUDE.md anything that now duplicates the standard, keeping only what is unique to the
@@ -95,6 +95,6 @@ needs the reason written down (PRINCIPLES.md, P12).
 | T41 | public (fork) | None | — | Fork of another project. |
 | CrossPlatformAPRS | public (archived) | None | — | Archived; superseded by APRS-Command. |
 | Learning-VS-Code-and-C-sharp | private | None | — | Practice repository. |
-| Engineering---Standards | public | — | — | This repository. |
+| Engineering-Standards | public | — | — | This repository. |
 
 Tiers for the projects not yet examined are provisional; each adoption audit confirms or changes them.

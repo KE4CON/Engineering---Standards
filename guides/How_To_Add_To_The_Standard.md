@@ -83,10 +83,10 @@ If the answers are yes, yes, yes, no — promote it. Otherwise leave it in the p
 
 ## Step 4 · Promote it to the standard
 
-This is done in the **Engineering---Standards** repository, as a pull request (PR) you review.
+This is done in the **Engineering-Standards** repository, as a pull request (PR) you review.
 
 **Start a Claude Code session with the standards repository** (on the web at claude.ai/code, choose
-`KE4CON/Engineering---Standards`; or in the Claude desktop app on your computer, open that folder). Then:
+`KE4CON/Engineering-Standards`; or in the Claude desktop app on your computer, open that folder). Then:
 
 > "Promote the candidate *[name]* from *[project]* into the KE4CON Engineering Standard as a new
 > *[audit method / test procedure / principle / kind of record]*. Here is the evidence: *[paste the
@@ -113,7 +113,7 @@ This is done in the **Engineering---Standards** repository, as a pull request (P
 
 **Review and merge it on GitHub:**
 
-1. Open the link Claude gives you (it looks like `https://github.com/KE4CON/Engineering---Standards/pull/2`).
+1. Open the link Claude gives you (it looks like `https://github.com/KE4CON/Engineering-Standards/pull/2`).
 2. Click the **Files changed** tab and read the new text. Check the list above.
 3. If something is wrong, tell Claude in the same session (for example, *"say it more simply"*), and it
    updates the same pull request.
@@ -168,7 +168,7 @@ project, record that as a **decision** in the project's CLAUDE.md, with the reas
 
 | What | Where |
 |---|---|
-| The standard (the official copy) | github.com/KE4CON/Engineering---Standards |
+| The standard (the official copy) | github.com/KE4CON/Engineering-Standards |
 | One-page summary every project loads | `ESSENTIALS.md` |
 | Audit methods M0–M12 (and new ones) | `QA.md` |
 | Principles P1–P16 (and new ones) | `PRINCIPLES.md` |
@@ -202,7 +202,7 @@ project, record that as a **decision** in the project's CLAUDE.md, with the reas
 - **The warning says the project has no `standards/` folder.** — That project has not adopted the standard
   yet. Ask: *"Adopt the KE4CON Engineering Standard in this project"* (ADOPTION.md has the steps).
 - **Claude says it cannot reach the standards repository.** — Start the session from the standards
-  repository itself (step 4), or tell Claude: *"Attach KE4CON/Engineering---Standards to this session."*
+  repository itself (step 4), or tell Claude: *"Attach KE4CON/Engineering-Standards to this session."*
 - **Two projects suggest the same rule.** — Promote it once and name both projects in the CHANGELOG.
 - **You are not sure whether something is general.** — Leave it as a candidate. Candidates cost nothing,
   and a second project needing the same thing is the best proof.

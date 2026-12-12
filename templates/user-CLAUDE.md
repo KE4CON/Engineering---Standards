@@ -3,7 +3,7 @@
   Put this file at:  Windows  %USERPROFILE%\.claude\CLAUDE.md   (e.g. C:\Users\jrosp\.claude\CLAUDE.md)
                      macOS / Linux  ~/.claude/CLAUDE.md
   And clone the standard once next to it:
-                     git clone https://github.com/KE4CON/Engineering---Standards.git ~/.claude/ke4con-standard
+                     git clone https://github.com/KE4CON/Engineering-Standards.git ~/.claude/ke4con-standard
   Update it now and then with:  git -C ~/.claude/ke4con-standard pull
   Windows: Claude Code's documentation does not say how "~" is expanded on Windows. Check after setup:
   start Claude Code in any folder and ask "which KE4CON standard version are you following?".

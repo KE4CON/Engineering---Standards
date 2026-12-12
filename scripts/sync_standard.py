@@ -46,7 +46,7 @@ def main(argv):
         f.write(
             "# KE4CON Engineering Standard — local copy\n\n"
             f"Version **{version}**, copied by `sync_standard.py`. **Do not edit these files here**: change the\n"
-            "standard at github.com/KE4CON/Engineering---Standards (by pull request), then re-run\n"
+            "standard at github.com/KE4CON/Engineering-Standards (by pull request), then re-run\n"
             "`python <standard-repo>/scripts/sync_standard.py .` from this project's root.\n")
     print(f"\nstandards/ is now version {version}. Commit it with a message like:\n"
           f"  Standards: sync KE4CON Engineering Standard {version}")

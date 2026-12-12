@@ -2,7 +2,7 @@
 
 ## KE4CON Engineering Standard (applies to this project)
 This project follows the **KE4CON Engineering Standard** — the copy in `standards/` (version in
-`standards/VERSION`; source: github.com/KE4CON/Engineering---Standards). It is part of these
+`standards/VERSION`; source: github.com/KE4CON/Engineering-Standards). It is part of these
 instructions; the rules in it apply to every change here. Do not edit files in `standards/` — update the
 standard upstream and re-sync with its `scripts/sync_standard.py`.
 
