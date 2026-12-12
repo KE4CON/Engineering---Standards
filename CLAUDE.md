@@ -27,4 +27,7 @@ tested, recorded and documented. It contains no project code.
 - `VERSION` — the current version, one line (read by projects' CI check).
 - `templates/` — drop-in files for adopting projects and for the user-level Claude file.
 - `scripts/sync_standard.py` — copies the standard into a project's `standards/` folder.
+- `guides/*.md` → `guides/*.pdf` — printable how-to guides for Jim. The `.md` is the source; rebuild the
+  PDF with `python scripts/build_guides.py` in the same PR as any change, and commit both. Keep each guide
+  in step with the documents it describes (e.g. ADOPTION.md "How the standard grows").
 - `CHANGELOG.md` — history of the standard.

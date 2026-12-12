@@ -30,6 +30,9 @@ CLAUDE.md (October–November 2026), with each rule rewritten to apply to any pr
 - **ADOPTION.md** — adoption tiers, the adoption PR, the register of all 17 KE4CON repositories, and
   **how the standard grows**: a project's new test procedure, audit method or rule is used locally,
   listed as a candidate in its findings ledger, then promoted here (next M/P number, minor version).
+- **guides/How_To_Add_To_The_Standard.pdf** — a printable, step-by-step guide (with the exact words to say
+  to Claude) for adding something new to the standard and syncing it into every project; built from the
+  `.md` beside it by `scripts/build_guides.py`.
 - **templates/** and **scripts/sync_standard.py** — the files a project needs to adopt.
 
 To confirm: the wording of "Rule #1" (P1) is reconstructed from how IcomRigControl's notes use it; the

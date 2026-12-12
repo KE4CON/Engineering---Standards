@@ -11,6 +11,10 @@ standard and adds only what is unique to it.
 > Every bug gets a test before you move on. Keep a written record of what changed, what was found, and
 > what was decided — and why.
 
+> **Printable how-to:** [guides/How_To_Add_To_The_Standard.pdf](guides/How_To_Add_To_The_Standard.pdf) —
+> the step-by-step procedure (with the exact words to say to Claude) for adding a new test procedure,
+> audit method, principle or kind of record to this standard, and rolling it out to every project.
+
 ## The documents
 
 | Document | What it covers |
@@ -23,6 +27,7 @@ standard and adds only what is unique to it.
 | [DOCUMENTATION.md](DOCUMENTATION.md) | **Documentation and installer standards** — audience, voice, the three core guides, the house pipeline. |
 | [STACK-DOTNET.md](STACK-DOTNET.md) | **C# / .NET / Avalonia rules** — the stack-specific lessons (applies to .NET projects only). |
 | [ADOPTION.md](ADOPTION.md) | **How a project adopts the standard**, and the register of every KE4CON project and its status. |
+| [guides/](guides/) | **Printable step-by-step guides** (PDF, built from the `.md` beside it with `scripts/build_guides.py`). |
 | [templates/](templates/) | Drop-in files: the CLAUDE.md section, changelog, findings ledger, CI check, `.gitattributes`, and the user-level Claude file for your own computers. |
 | [CHANGELOG.md](CHANGELOG.md) | Every change to this standard, newest first. |
 
