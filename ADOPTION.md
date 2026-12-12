@@ -45,6 +45,35 @@
 - A project may add rules; it may not weaken one. If a rule truly cannot apply, record that as a decision
   in the project's CLAUDE.md with the reason.
 
+## How the standard grows: from a project's lesson to everyone's rule
+
+The standard is meant to grow. When a project needs a new test procedure, a new audit method, or learns a
+new rule the hard way, it goes through three steps:
+
+1. **Use it in the project first.** Write the new procedure or rule into the project — its CLAUDE.md, its
+   test checklist, or a new audit method in its findings ledger — and record in the ledger what it found.
+   A rule earns its place by catching something real.
+2. **Mark it as a candidate.** In the project's findings ledger, add a line under
+   **"Candidates for the standard"**: what the rule or method is, the incident or result that proved it,
+   and why it would apply beyond this project. Not every project lesson is general — a one-device quirk
+   stays in the project.
+3. **Promote it by pull request to this repository.** Written for any project (what / why / how, citing
+   the project and date it was learned on), with:
+   - **a new audit method** → the next number in QA.md's catalog (**M13**, M14, …, never renumbering the
+     old ones), placed in the right tier, with its row added to "How to pick methods";
+   - **a new test procedure** → QA.md ("Keeping tests trustworthy" or the gates), or WORKFLOW.md if it is a
+     process step such as a hardware session;
+   - **a new principle** → the next number in PRINCIPLES.md (**P17**, …), and a one-line summary in
+     ESSENTIALS.md;
+   - **a new audit-trail record** → AUDIT-TRAIL.md, with a template in `templates/`;
+   - a **minor** version bump and a CHANGELOG entry naming the project the lesson came from.
+
+   Then every project picks it up on its next sync (the CI check flags that a new version exists), and the
+   originating project replaces its local copy of the rule with a pointer to the standard.
+
+A change to an *existing* rule follows the same path. Relaxing or removing a rule is a **major** version and
+needs the reason written down (PRINCIPLES.md, P12).
+
 ## Project register
 
 | Project | Visibility | Tier | Status | Notes |

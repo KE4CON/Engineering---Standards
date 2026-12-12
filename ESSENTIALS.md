@@ -38,6 +38,9 @@ the task calls for it.*
 - Timing/socket/background-loop tests go in the non-parallel `SerialIo` collection; generous timeouts or
   polling; inject a fake reply only after the request is seen.
 - Audits use named methods M0–M12 (`QA.md`); before a release run M0 → M1 → M8 → M10 + the hardware checklist.
+- New test procedure, audit method or hard-won rule? Use it in the project, list it under "Candidates for
+  the standard" in the findings ledger, then promote it by PR to the standard (`ADOPTION.md`, "How the
+  standard grows"): next M-number / P-number, minor version bump.
 
 ## Audit trail (full text: `AUDIT-TRAIL.md`) — updated in the same PR as the work
 1. `docs/CHANGELOG.md` — dated diary, newest first, what changed for the user and why, with the PR number.

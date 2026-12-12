@@ -249,6 +249,14 @@ Each method: **Finds** · **Best for** · **How to run** · **Invoke by saying**
 
 ---
 
+### Adding a method
+
+The catalog grows. A project that invents a useful new kind of audit or test uses it locally first, then
+promotes it here as the next number (M13, M14, …) — see ADOPTION.md, "How the standard grows". Existing
+method numbers never change, so old ledger entries stay meaningful.
+
+---
+
 ## How to pick methods for a given codebase
 
 | If the code has… | Run, in order |

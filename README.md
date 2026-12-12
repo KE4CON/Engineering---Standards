@@ -45,6 +45,11 @@ standard and adds only what is unique to it.
 The standard changes only on purpose: by pull request to this repository, with a version bump and a
 [CHANGELOG.md](CHANGELOG.md) entry saying what changed and why. See [CLAUDE.md](CLAUDE.md) for the rules.
 
+**It is meant to grow.** When a project needs a new test procedure or audit method, or learns a new rule
+the hard way, the project uses it first, records the evidence in its findings ledger under "Candidates for
+the standard", and then promotes it here so every project gets it — see
+[ADOPTION.md](ADOPTION.md#how-the-standard-grows-from-a-projects-lesson-to-everyones-rule).
+
 - **Patch** (1.0.**x**) — wording, typos, clarifications. No project needs to act.
 - **Minor** (1.**x**.0) — a new rule or method. Projects pick it up on their next sync.
 - **Major** (**x**.0.0) — a rule changes or is removed. Each project re-checks its adoption.

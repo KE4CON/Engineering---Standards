@@ -25,6 +25,16 @@ Status: ☑ fixed (name the regression test) · ◐ partial · ☐ open · ⏸ w
 
 ---
 
+## Candidates for the standard
+
+Lessons from this project that may belong in the KE4CON Engineering Standard for every project
+(ADOPTION.md, "How the standard grows"). One line each: the rule or method, the evidence, and why it is
+general. Mark ☑ with the standard's version once promoted.
+
+- ☐ <rule or method> — evidence: <session / incident> — general because: <reason>.
+
+---
+
 ## Sessions
 
 ### YYYY-MM-DD — <Method(s), e.g. M1 Multi-Lens + M3 Fuzz> (<who / where / which hardware>)

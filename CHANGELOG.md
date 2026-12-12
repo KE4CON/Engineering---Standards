@@ -27,7 +27,9 @@ CLAUDE.md (October–November 2026), with each rule rewritten to apply to any pr
   source-of-truth manifest, hardware verification sessions, per-computer safety notes.
 - **DOCUMENTATION.md** — the house documentation and installer standards (unchanged from the projects).
 - **STACK-DOTNET.md** — the .NET/Avalonia rules and version decisions.
-- **ADOPTION.md** — adoption tiers, the adoption PR, and the register of all 17 KE4CON repositories.
+- **ADOPTION.md** — adoption tiers, the adoption PR, the register of all 17 KE4CON repositories, and
+  **how the standard grows**: a project's new test procedure, audit method or rule is used locally,
+  listed as a candidate in its findings ledger, then promoted here (next M/P number, minor version).
 - **templates/** and **scripts/sync_standard.py** — the files a project needs to adopt.
 
 To confirm: the wording of "Rule #1" (P1) is reconstructed from how IcomRigControl's notes use it; the
