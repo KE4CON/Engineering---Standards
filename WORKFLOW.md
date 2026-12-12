@@ -1,6 +1,6 @@
 # Development Workflow
 
-*KE4CON Engineering Standard v1.2.0 — how work moves from an idea to a release.*
+*KE4CON Engineering Standard v1.2.1 — how work moves from an idea to a release.*
 
 > **In a nutshell.** Start every session by reading CLAUDE.md, then building and testing. Work on a branch,
 > one piece per pull request. CI must be green on Windows, macOS and Linux before merging. Update the docs,
@@ -136,6 +136,12 @@ and adds a Claude Code **start-up hook** that runs `git pull` on the standard at
 session — so whichever computer you sit down at follows the newest standard, and an offline computer
 simply keeps its copy. The standard is only ever changed on GitHub by pull request, so a computer's copy
 never conflicts. Project copies (`standards/`) are updated by each project's sync pull request.
+
+Check a computer after setup from your **home folder**: `claude -p "Which KE4CON Engineering Standard
+version are you following? One line."` (or ask the same in a new local session of the Claude desktop app).
+Confirmed 2026-12-12 on a MacBook Pro (bash, Claude desktop app) and on Windows 11 (Windows PowerShell
+5.1, Claude Code 2.1.332). Windows PowerShell 5.1 writes `>` and `&` in `settings.json` as `\u003e` and
+`\u0026` — valid JSON, the same characters.
 
 ## 8 · Keeping CLAUDE.md healthy
 
