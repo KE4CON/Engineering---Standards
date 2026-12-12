@@ -1,1 +1,69 @@
-# Engineering---Standards
+# KE4CON Engineering Standard
+
+**Version 1.0.0** · Owner: Jim Rospopo, KE4CON · Applies to every KE4CON project — past, present and future.
+
+One set of engineering and design principles, one quality assurance (QA) process, one audit trail and one
+development workflow, kept in one place so every project works the same way. Each project adopts this
+standard and adds only what is unique to it.
+
+> **In a nutshell.** Build foundations first, one piece per pull request. Never guess — ground every value
+> in the real specification, and write down what is not yet confirmed. Protect the user's data above all.
+> Every bug gets a test before you move on. Keep a written record of what changed, what was found, and
+> what was decided — and why.
+
+> **Printable how-to:** [guides/How_To_Add_To_The_Standard.pdf](guides/How_To_Add_To_The_Standard.pdf) —
+> the step-by-step procedure (with the exact words to say to Claude) for adding a new test procedure,
+> audit method, principle or kind of record to this standard, and rolling it out to every project.
+
+## The documents
+
+| Document | What it covers |
+|---|---|
+| [ESSENTIALS.md](ESSENTIALS.md) | **The one-page summary** every project imports into CLAUDE.md, so it is in mind in every session. |
+| [PRINCIPLES.md](PRINCIPLES.md) | **Engineering and design principles** — the standing rules every decision follows. |
+| [QA.md](QA.md) | **Quality assurance process** — the gates, the 12 audit methods, and how to keep tests reliable. |
+| [AUDIT-TRAIL.md](AUDIT-TRAIL.md) | **Audit trail** — the changelog, findings ledger, verified/unverified lists and decision records every project keeps. |
+| [WORKFLOW.md](WORKFLOW.md) | **Development workflow** — session start, branches and pull requests, CI, releases, the docs pipeline. |
+| [DOCUMENTATION.md](DOCUMENTATION.md) | **Documentation and installer standards** — audience, voice, the three core guides, the house pipeline. |
+| [STACK-DOTNET.md](STACK-DOTNET.md) | **C# / .NET / Avalonia rules** — the stack-specific lessons (applies to .NET projects only). |
+| [ADOPTION.md](ADOPTION.md) | **How a project adopts the standard**, and the register of every KE4CON project and its status. |
+| [guides/](guides/) | **Printable step-by-step guides** (PDF, built from the `.md` beside it with `scripts/build_guides.py`). |
+| [templates/](templates/) | Drop-in files: the CLAUDE.md section, changelog, findings ledger, CI check, `.gitattributes`, and the user-level Claude file for your own computers. |
+| [CHANGELOG.md](CHANGELOG.md) | Every change to this standard, newest first. |
+
+## How it reaches every project
+
+1. **In each repository.** `scripts/sync_standard.py` copies the standard into that project's
+   `standards/` folder, stamped with the version. The project's `CLAUDE.md` imports the one-page
+   `ESSENTIALS.md`, so every Claude Code session in that project — on your computer or in the cloud — works
+   by it; the full documents sit beside it and are read when a task needs them (importing them all would
+   load ~900 lines into every session). The project's own
+   `CLAUDE.md` then holds only what is unique to that project.
+2. **On your own computers.** `templates/user-CLAUDE.md` goes in Claude Code's user-level file
+   (`~/.claude/CLAUDE.md` on macOS/Linux, `%USERPROFILE%\.claude\CLAUDE.md` on Windows), so even a brand-new
+   project starts under the standard from its first session.
+3. **Staying current.** A small CI job in each project (`templates/standard-check.yml`) compares the
+   project's copy with the latest version here and posts a warning — never a failure — when it falls behind.
+
+## Changing the standard
+
+The standard changes only on purpose: by pull request to this repository, with a version bump and a
+[CHANGELOG.md](CHANGELOG.md) entry saying what changed and why. See [CLAUDE.md](CLAUDE.md) for the rules.
+
+**It is meant to grow.** When a project needs a new test procedure or audit method, or learns a new rule
+the hard way, the project uses it first, records the evidence in its findings ledger under "Candidates for
+the standard", and then promotes it here so every project gets it — see
+[ADOPTION.md](ADOPTION.md#how-the-standard-grows-from-a-projects-lesson-to-everyones-rule).
+
+- **Patch** (1.0.**x**) — wording, typos, clarifications. No project needs to act.
+- **Minor** (1.**x**.0) — a new rule or method. Projects pick it up on their next sync.
+- **Major** (**x**.0.0) — a rule changes or is removed. Each project re-checks its adoption.
+
+## Where it came from
+
+Version 1.0 is distilled from two projects: **IcomRigControl** (where most of these rules were learned,
+often the hard way, August–December 2026) and **SDS Studio** (which adopted them and added the
+hardware-verification discipline). Rules cite the project and date they came from, so the reason
+behind each one is never lost.
+
+Copyright © 2026 James Rospopo, KE4CON.
