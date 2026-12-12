@@ -5,6 +5,17 @@ why, and the pull request.
 
 ---
 
+## 1.2.2 — 2026-12-12
+
+### Every project registered under the standard (patch — no rule changed)
+
+- **Project register** (ADOPTION.md): the 13 remaining Full and Light projects are registered under the
+  standard ("Pass 1" — each gets the `standards/` copy, the CLAUDE.md import, a changelog, a findings ledger
+  and the weekly version check, in one pull request per project; no code or documents changed). Their
+  adoption audits ("Pass 2") follow one project at a time, starting with IcomRigControl. New status key ◐.
+- **`templates/CLAUDE-section.md`** now names `standards/DISTRIBUTION.md` (added in 1.1.0, missing from the
+  template) and marks STACK-DOTNET.md as .NET-only.
+
 ## 1.2.1 — 2026-12-12
 
 ### Setup confirmed on both of the owner's computers; adoption offers only in real projects (patch)
