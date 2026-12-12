@@ -5,8 +5,9 @@
   And clone the standard once next to it:
                      git clone https://github.com/KE4CON/Engineering-Standards.git ~/.claude/ke4con-standard
   Update it now and then with:  git -C ~/.claude/ke4con-standard pull
-  Windows: Claude Code's documentation does not say how "~" is expanded on Windows. Check after setup:
-  start Claude Code in any folder and ask "which KE4CON standard version are you following?".
+  Windows: "~" works in the import line (confirmed 2026-12-12, Windows 11, Claude Code 2.1.332).
+  Check after setup, from an empty folder:
+      claude -p "Which KE4CON Engineering Standard version are you following, and what is rule P1?"
   This file applies on THIS computer only; cloud sessions rely on each project's standards/ copy.
 -->
 
