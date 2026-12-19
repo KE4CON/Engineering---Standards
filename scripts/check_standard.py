@@ -115,7 +115,7 @@ def check_sync_list():
     spec.loader.exec_module(sync)
     shipped = set(sync.DOCS) | set(sync.DOTNET)
     for name in sorted(os.listdir(ROOT)):
-        if name.endswith(".md") and name not in ("README.md", "CLAUDE.md") and name not in shipped:
+        if name.endswith(".md") and name not in ("README.md", "CLAUDE.md", "AGENTS.md") and name not in shipped:
             problems.append(f"scripts/sync_standard.py does not copy {name} to projects")
 
 
